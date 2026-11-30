@@ -1,0 +1,7 @@
+Teaser "Besok Dimulai" — Tradix × BingX Trading Event (1–14 Desember 2026)
+
+Voice-over: the user's own ElevenLabs cloned voice ("monsky"), model eleven_multilingual_v2. Rights: the user's.
+Music and sound effects: original, synthesised in code (mix.py, procedural foley from Lemo-Opuscar core/audio/sfx.py, MIT). No samples.
+Fonts (SIL Open Font License 1.1, via Fontsource npm packages): Inter, Inter Tight, JetBrains Mono — licence texts in fonts/.
+Style engine: engine.js adapted from the Dark Tech Keynote demo of Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar), MIT.
+Names "Tradix Community" and "BingX" appear as text only (no logos), supplied by the user for their own partner event.
