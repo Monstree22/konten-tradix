@@ -1,0 +1,8 @@
+Panduan Event Tradix × BingX (Video 2 + 3 + 4 digabung) — 1–14 Desember 2026
+
+Voice-over: the user's own ElevenLabs cloned voice ("monsky"), model eleven_multilingual_v2, one take. Rights: the user's.
+Music and sound effects: original, synthesised in code (audio/mix.py; procedural foley from Lemo-Opuscar core/audio/sfx.py, MIT). No samples.
+Fonts (SIL Open Font License 1.1, via Fontsource npm packages): Inter, JetBrains Mono — licence texts in fonts/.
+3D engine: src/world.js, cards.js, voxel.js, anim.js, camera.js, post.js, main.js, captions.js adapted from the Tabletop App Flythrough demo of Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar), MIT. three.js (MIT).
+Characters and props (Tixi, envelope, ticket, T-shirt) are original pixel art made for this film.
+Names "Tradix Community", "BingX" and the Instagram handles @tradixcommunity, @zeeeeerrr_rr, @kenzosanda, @888qzr appear as text only (no logos), supplied by the user. App screens are generic, not copies of real apps.
