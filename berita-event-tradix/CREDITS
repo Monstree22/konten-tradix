@@ -1,0 +1,7 @@
+Berita Event Tradix × BingX (Video 2 + 3 + 4, gaya Broadcast News Package) — 1–14 Desember 2026
+Voice-over: the user's own ElevenLabs cloned voice ("monsky"), eleven_multilingual_v2. Rights: the user's.
+Music and sound effects: original, synthesised in code (audio/mix.py; foley helpers from Lemo-Opuscar core/audio/sfx.py, MIT). No samples.
+Fonts (SIL Open Font License 1.1, via Fontsource): Barlow Condensed, IBM Plex Mono — fonts/.
+Drawing code: original canvas code written for this film, following the Broadcast News Package style of Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar).
+"TRADIX" plate is drawn for this film (no real broadcaster's logo, set or ident). Names and handles appear as text only, supplied by the user.
+Subtitles ship separately as subtitles_id.srt (this style keeps a clean frame: no burned-in subtitles).
