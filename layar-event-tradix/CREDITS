@@ -1,0 +1,6 @@
+Layar Event Tradix × BingX (Video 2 + 3 + 4, gaya Mascot Screencast) — 1–14 Desember 2026
+Voice-over: the user's own ElevenLabs cloned voice ("monsky"), eleven_multilingual_v2. Rights: the user's.
+Music and sound effects: original, synthesised in code (audio/mix.py; foley helpers from Lemo-Opuscar core/audio/sfx.py, MIT). No samples.
+Fonts (SIL Open Font License 1.1, via Fontsource): Inter, JetBrains Mono — fonts/.
+Drawing code: original canvas code written for this film, following the Mascot Screencast style of Lemo-Opuscar (https://github.com/lemomo-ai/lemo-opuscar).
+The app screens are generic mock-ups, not copies of the BingX or Instagram apps. Tixi is an original pixel mascot. Names and handles appear as text only, supplied by the user.
